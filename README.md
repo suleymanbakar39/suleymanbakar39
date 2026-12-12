@@ -1,136 +1,86 @@
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:1A0005,70:E30A17,100:050505&height=210&section=header&text=S%C3%9CLEYMAN%20BAKAR&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CYBER%20SECURITY%20%2F%2F%20BACKEND%20ARCHITECTURE&descAlignY=60&descSize=16&descColor=FF2A4B](https://capsule-render.vercel.app/api?type=waving&color=0:050505,40:1A0005,70:E30A17,100:050505&height=210&section=header&text=S%C3%9CLEYMAN%20BAKAR&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CYBER%20SECURITY%20%2F%2F%20BACKEND%20ARCHITECTURE&descAlignY=60&descSize=16&descColor=FF2A4B)"/>
-
-<a href="[https://github.com/suleymanbakar39](https://github.com/suleymanbakar39)">
-  <img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF003C&center=true&vCenter=true&width=650&lines=%5B+%5D+INITIALIZING+SECURITY+PROTOCOLS...;BUILDING+SECURE+SYSTEMS%2C+ONE+LINE+AT+A+TIME.;BUILD+%E2%86%92+BREAK+%E2%86%92+LEARN+%E2%86%92+SECURE.;OFFENSIVE+SECURITY+%7C+DEVSECOPS+%7C+BACKEND](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=FF003C&center=true&vCenter=true&width=650&lines=%5B+%5D+INITIALIZING+SECURITY+PROTOCOLS...;BUILDING+SECURE+SYSTEMS%2C+ONE+LINE+AT+A+TIME.;BUILD+%E2%86%92+BREAK+%E2%86%92+LEARN+%E2%86%92+SECURE.;OFFENSIVE+SECURITY+%7C+DEVSECOPS+%7C+BACKEND)" alt="Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=slice&color=0:09090B,70:180508,100:E30A17&height=200&section=header&text=S%C3%9CLEYMAN%20BAKAR&fontSize=48&fontColor=FFFFFF&fontAlign=30&fontAlignY=42&desc=CYBER%20SECURITY%20%20%E2%80%A2%20%20BACKEND%20ENGINEERING&descAlign=30&descAlignY=64&descSize=15&descColor=E30A17"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=FF003C)](https://github.com/suleymanbakar39)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-FF003C?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://linkedin.com/in/suleyman-bakar-836113199)
-[![Mail](https://img.shields.io/badge/TRANSMIT_MAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=FF003C)](mailto:suleymanbakar39@gmail.com)
+<a href="https://github.com/suleymanbakar39"><img src="https://img.shields.io/badge/GITHUB-09090B?style=flat-square&logo=github&logoColor=FFFFFF" /></a>
+<a href="https://linkedin.com/in/suleyman-bakar-836113199"><img src="https://img.shields.io/badge/LINKEDIN-E30A17?style=flat-square&logo=linkedin&logoColor=FFFFFF" /></a>
+<a href="mailto:suleymanbakar39@gmail.com"><img src="https://img.shields.io/badge/EMAIL-09090B?style=flat-square&logo=gmail&logoColor=E30A17" /></a>
 
 </div>
 
----
+<br/>
 
-### `01 // SYSTEM_IDENTITY`
+> **Karabük Üniversitesi Bilgisayar Mühendisliği** öğrencisiyim. Ölçeklenebilir backend mimarileri geliştirirken web uygulama güvenliği, sızma testleri, kriptografi ve DevSecOps pratikleri üzerine odaklanıyorum.
+>
+> `Build` ➔ `Break` ➔ `Learn` ➔ `Secure`
 
-```bash
-┌──(root㉿suleyman)-[~]
-└─# cat identity.json
-{
-  "user": "Süleyman Bakar",
-  "institution": "Karabük Üniversitesi — Bilgisayar Mühendisliği",
-  "roles": ["Cyber Security Enthusiast", "Backend Developer", "DevSecOps"],
-  "mission": "Ölçeklenebilir backend sistemleri tasarlarken zafiyet analizi, güvenli kimlik doğrulama ve veri şifreleme mekanizmaları geliştirmek.",
-  "status": "ACTIVE // READY FOR DEPLOYMENT"
-}
-```
+<br/>
 
----
+### `FOCUS`
 
-### `02 // CORE_MODULES`
+| Security | Backend | Research |
+| :--- | :--- | :--- |
+| Web Application Security (`SQLi`, `XSS`, `LFI`) | Scalable API Architecture | Vulnerability Analysis |
+| Penetration Testing (`Nmap`, `Metasploit`) | Authentication & Authorization (`RBAC`, `2FA`) | Secure System Design |
+| DevSecOps & Hardening | Relational Databases (`PostgreSQL`, `MySQL`) | Cryptography (`AES-256-GCM`) |
 
-<div align="center">
+<br/>
 
-| 🛡️ `OFFENSIVE & DEFENSIVE` | ⚙️ `BACKEND ARCHITECTURE` | 🧠 `SECURITY RESEARCH` |
-| :---: | :---: | :---: |
-| Web Application Security | Scalable API Development | Vulnerability Analysis |
-| Penetration Testing | Auth & Identity (RBAC / 2FA) | Secure System Design |
-| DevSecOps & Hardening | Relational Database Design | Applied Cryptography |
+### `STACK`
 
-</div>
+**Backend & Languages**  
+<img src="https://img.shields.io/badge/Python-09090B?style=flat-square&logo=python&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/FastAPI-09090B?style=flat-square&logo=fastapi&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/Java-09090B?style=flat-square&logo=openjdk&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/PHP-09090B?style=flat-square&logo=php&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/C-09090B?style=flat-square&logo=c&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/JavaScript-09090B?style=flat-square&logo=javascript&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/PostgreSQL-09090B?style=flat-square&logo=postgresql&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/MySQL-09090B?style=flat-square&logo=mysql&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/Git-09090B?style=flat-square&logo=git&logoColor=E30A17" />
 
----
+**Security & Infrastructure**  
+<img src="https://img.shields.io/badge/Kali_Linux-E30A17?style=flat-square&logo=kalilinux&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Nmap-09090B?style=flat-square&logoColor=FFFFFF" />
+<img src="https://img.shields.io/badge/Metasploit-09090B?style=flat-square&logo=metasploit&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/Fortigate-09090B?style=flat-square&logo=fortinet&logoColor=E30A17" />
+<img src="https://img.shields.io/badge/AES--256--GCM-09090B?style=flat-square&logo=letsencrypt&logoColor=E30A17" />
 
-### `03 // EXECUTION_PIPELINE`
+<br/>
 
-```text
-  [01] BUILD      ──▶  Ölçeklenebilir Backend & API Mimarisi
-        │
-  [02] BREAK      ──▶  Sızma Testi, Zafiyet Tarama (SQLi / XSS / LFI)
-        │
-  [03] LEARN      ──▶  Kök Neden Analizi & Tehdit Modelleme
-        │
-  [04] SECURE     ──▶  AES-256-GCM, RBAC, SAST & Sistem Sıkılaştırma
-```
+### `SELECTED WORK`
 
----
+#### **[SecGov](https://github.com/suleymanbakar39/SecGov)** `— Security Governance Platform`
+Hassas verilerin korunması ve uygulama güvenliğinin yönetilmesi için geliştirilen güvenlik platformu.  
+`AES-256-GCM` · `TOTP` · `RBAC` · `SAST` · `Secret Detection`
 
-### `04 // TECH_ARSENAL`
+#### **[Eventify](https://github.com/suleymanbakar39/Eventify)** `— Event & Ticket Management`
+SQLi ve XSS korumaları, güvenli kimlik doğrulama akışlarıyla geliştirilen etkinlik ve bilet yönetim sistemi.  
+`Java` · `PHP` · `MySQL` · `Authentication` · `Web Security`
 
-**`> BACKEND & LANGUAGES`**
-<p align="left">
-  <img src="[https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FF003C](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=FF003C](https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=FF003C](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=FF003C](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=FF003C](https://img.shields.io/badge/C-0D1117?style=for-the-badge&logo=c&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=FF003C](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=FF003C](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=FF003C](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FF003C](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=FF003C)" />
-</p>
-
-**`> CYBER_SECURITY & NETWORK`**
-<p align="left">
-  <img src="[https://img.shields.io/badge/Kali_Linux-E30A17?style=for-the-badge&logo=kalilinux&logoColor=FFFFFF](https://img.shields.io/badge/Kali_Linux-E30A17?style=for-the-badge&logo=kalilinux&logoColor=FFFFFF)" />
-  <img src="[https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=gnubash&logoColor=FF003C](https://img.shields.io/badge/Nmap-0D1117?style=for-the-badge&logo=gnubash&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=FF003C](https://img.shields.io/badge/Metasploit-0D1117?style=for-the-badge&logo=metasploit&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/Web_Sec-SQLi_%7C_XSS_%7C_LFI-E30A17?style=for-the-badge](https://img.shields.io/badge/Web_Sec-SQLi_%7C_XSS_%7C_LFI-E30A17?style=for-the-badge)" />
-  <img src="[https://img.shields.io/badge/Crypto-AES--256--GCM-0D1117?style=for-the-badge&logo=letsencrypt&logoColor=FF003C](https://img.shields.io/badge/Crypto-AES--256--GCM-0D1117?style=for-the-badge&logo=letsencrypt&logoColor=FF003C)" />
-  <img src="[https://img.shields.io/badge/Fortigate-Firewall-E30A17?style=for-the-badge&logo=fortinet&logoColor=FFFFFF](https://img.shields.io/badge/Fortigate-Firewall-E30A17?style=for-the-badge&logo=fortinet&logoColor=FFFFFF)" />
-</p>
-
----
-
-### `05 // DEPLOYED_OPERATIONS`
-
-| Operation | Description | Stack & Security | Access |
-| :--- | :--- | :--- | :---: |
-| **🛡️ SecGov** | Hassas verilerin korunması ve uygulama güvenliğinin yönetimi için geliştirilen güvenlik yönetişim platformu. | `AES-256-GCM` `TOTP` `RBAC` `SAST` `Secret Detection` | [![View](https://img.shields.io/badge/ACCESS-E30A17?style=flat-square&logo=github&logoColor=white)](https://github.com/suleymanbakar39/SecGov) |
-| **🎟️ Eventify** | Güvenli kimlik doğrulama ve saldırı korumalarına sahip etkinlik ve bilet yönetim sistemi. | `Java` `PHP` `MySQL` `SQLi & XSS Protection` | [![View](https://img.shields.io/badge/ACCESS-E30A17?style=flat-square&logo=github&logoColor=white)](https://github.com/suleymanbakar39/Eventify) |
-| **🎯 WinSec Lab** | Windows ortamlarında keşif (enumeration), zafiyet tespiti ve ayrıcalık yükseltme (privilege escalation) sızma testi çalışmaları. | `Nmap` `Metasploit` `Kali Linux` | `INTERNAL LAB` |
-
----
-
-### `06 // SECURITY_INTERESTS`
-
-<div align="center">
-
-**`WEB APPLICATION SECURITY`**  
-`SQLi` · `XSS` · `LFI` · `Authentication` · `Authorization`
-
-**`PENETRATION TESTING`**  
+#### **Windows Security & Pentest Labs** `— Research`
+Nmap ile servis keşfi (enumeration), zafiyet analizi ve Metasploit ile ayrıcalık yükseltme (privilege escalation) çalışmaları.  
 `Nmap` · `Metasploit` · `Kali Linux`
 
-**`SECURE DEVELOPMENT`**  
-`Cryptography` · `RBAC` · `2FA` · `Secure APIs`
+<br/>
 
-</div>
-
----
-
-### `07 // GITHUB_TELEMETRY`
+### `ACTIVITY`
 
 <div align="center">
 
-<img height="175" src="[https://github-readme-stats.vercel.app/api?username=suleymanbakar39&show_icons=true&bg_color=0D1117&border_color=E30A17&title_color=FF003C&icon_color=FF003C&text_color=E6EDF3](https://github-readme-stats.vercel.app/api?username=suleymanbakar39&show_icons=true&bg_color=0D1117&border_color=E30A17&title_color=FF003C&icon_color=FF003C&text_color=E6EDF3)"/>
-<img height="175" src="[https://github-readme-streak-stats.herokuapp.com/?user=suleymanbakar39&background=0D1117&border_color=E30A17&ring=FF003C&fire=FF003C&currStreakLabel=FF003C&sideLabels=E6EDF3&dates=8B949E](https://github-readme-streak-stats.herokuapp.com/?user=suleymanbakar39&background=0D1117&border_color=E30A17&ring=FF003C&fire=FF003C&currStreakLabel=FF003C&sideLabels=E6EDF3&dates=8B949E)"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=suleymanbakar39&bg_color=09090B&color=A1A1AA&line=E30A17&point=FFFFFF&area=true&area_color=E30A17&hide_border=true" />
+
+<br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=suleymanbakar39&show_icons=true&hide_border=true&bg_color=09090B&title_color=E30A17&icon_color=E30A17&text_color=E4E4E7"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=suleymanbakar39&hide_border=true&background=09090B&ring=E30A17&fire=E30A17&currStreakLabel=E30A17&sideLabels=E4E4E7&dates=71717A"/>
 
 </div>
 
----
+<br/>
 
 <div align="center">
-
-### 🇹🇷 `GÜVENLİK BİR ÖZELLİK DEĞİL, TEMELDİR.`
-
-`[ CYBER SECURITY • BACKEND • SECURE SOFTWARE ]`
-
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:E30A17,100:050505&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:E30A17,100:050505&height=110&section=footer)"/>
-
+  <sub><b>GÜVENLİK BİR ÖZELLİK DEĞİL, TEMELDİR.</b></sub>
 </div>
